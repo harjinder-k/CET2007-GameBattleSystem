@@ -87,10 +87,11 @@ namespace GameBattleSystem.Tests
         {
             manager.LoadDefaultCharacters();
 
-            List<Character> results = manager.FindByName("LA");  // Lancelot, Legolas? (only names containing "la")
+            List<Character> results = manager.FindByName("LA");  // "la" is inside Lancelot and Legolas
 
-            Assert.HasCount(1, results);
+            Assert.HasCount(2, results);
             Assert.AreEqual("Lancelot", results[0].Name);
+            Assert.AreEqual("Legolas", results[1].Name);
         }
 
         [TestMethod]
