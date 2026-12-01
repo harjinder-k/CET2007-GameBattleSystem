@@ -1,0 +1,16 @@
+[2026-12-01 16:13:33] Application started.
+[2026-12-01 16:13:33] Loaded 6 characters from characters.json.
+[2026-12-01 16:13:33] Loaded 0 battle records from battles.json.
+[2026-12-01 16:13:33] BATTLE: Battle started: Robin (Archer) vs Legolas (Archer).
+[2026-12-01 16:13:33] BATTLE: Round 1: Robin defends and braces for the next attack.
+[2026-12-01 16:13:33] BATTLE: Round 1: Legolas attacks Robin for 9 damage. (reduced because Robin was defending)
+[2026-12-01 16:13:33] BATTLE: Round 2: Robin uses Power Shot on Legolas for 43 damage!
+[2026-12-01 16:13:33] BATTLE: Round 2: Legolas attacks Robin for 18 damage.
+[2026-12-01 16:13:33] BATTLE: Round 3: Robin attacks Legolas for 19 damage.
+[2026-12-01 16:13:33] BATTLE: Round 3: Legolas attacks Robin for 18 damage.
+[2026-12-01 16:13:33] BATTLE: Round 4: Robin uses Power Shot on Legolas for 43 damage!
+[2026-12-01 16:13:33] BATTLE: Battle ended: Legolas is defeated. Robin wins!
+[2026-12-01 16:13:33] Battle recorded: 2026-12-01 16:13 | Robin vs Legolas | Victory | Rounds: 4 | HP left: 40 / 0
+[2026-12-01 16:13:33] Input stream closed. Exiting.
+[2026-12-01 16:13:33] Characters and battle history saved to JSON.
+[2026-12-01 16:13:33] Application closed.

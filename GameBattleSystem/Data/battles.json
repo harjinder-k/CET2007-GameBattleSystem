@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "Date": "2026-12-01T16:13:33.3960223+00:00",
+    "PlayerName": "Robin",
+    "EnemyName": "Legolas",
+    "Result": "Victory",
+    "Rounds": 4,
+    "PlayerHealthRemaining": 40,
+    "EnemyHealthRemaining": 0
+  }
+]
