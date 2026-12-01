@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameBattleSystem.Tests/GameBattleSystem.Tests.csproj" />
+  <Project Path="GameBattleSystem/GameBattleSystem.csproj" />
+</Solution>
