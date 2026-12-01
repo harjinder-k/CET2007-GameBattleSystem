@@ -1,0 +1,8 @@
+[
+  { "Id": 1, "Name": "Arthur",   "Type": "Knight", "Health": 120, "Attack": 18, "Defence": 10 },
+  { "Id": 2, "Name": "Lancelot", "Type": "Knight", "Health": 130, "Attack": 16, "Defence": 12 },
+  { "Id": 3, "Name": "Legolas",  "Type": "Archer", "Health": 90,  "Attack": 22, "Defence": 5 },
+  { "Id": 4, "Name": "Robin",    "Type": "Archer", "Health": 85,  "Attack": 24, "Defence": 4 },
+  { "Id": 5, "Name": "Merlin",   "Type": "Mage",   "Health": 80,  "Attack": 20, "Defence": 3 },
+  { "Id": 6, "Name": "Gandalf",  "Type": "Mage",   "Health": 75,  "Attack": 22, "Defence": 2 }
+]
