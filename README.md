@@ -65,7 +65,6 @@ After every player action (attack, defend or special ability) the enemy makes a 
 
 ## Project structure
 
-```
 GameBattleSystem.slnx
 GameBattleSystem/              console application
   Program.cs
@@ -78,7 +77,6 @@ GameBattleSystem/              console application
   UI/            GameApp, BattleRunner, InputHelper, ConsoleDisplay
   Data/          characters.json, battles.json, battle_log.txt
 GameBattleSystem.Tests/        MSTest unit and integration tests (48 tests)
-```
 
 ## Tests
 
