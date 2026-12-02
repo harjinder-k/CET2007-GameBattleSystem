@@ -78,7 +78,6 @@ GameBattleSystem/              console application
   UI/            GameApp, BattleRunner, InputHelper, ConsoleDisplay
   Data/          characters.json, battles.json, battle_log.txt
 GameBattleSystem.Tests/        MSTest unit and integration tests (48 tests)
-docs/diagrams/                 editable draw.io diagrams and PNG exports
 ```
 
 ## Tests
@@ -95,11 +94,3 @@ docs/diagrams/                 editable draw.io diagrams and PNG exports
 | `TestFixture_BattleTests` (includes a fake observer and integration tests) | 10 |
 | `TestFixture_LoggerTests` | 3 |
 
-## Diagrams
-
-Editable draw.io files are in [`docs/diagrams`](docs/diagrams):
-
-* [`class-diagram.drawio`](docs/diagrams/class-diagram.drawio) ([PNG](docs/diagrams/class-diagram.png)) – UML class diagram.
-* [`sequence-diagrams.drawio`](docs/diagrams/sequence-diagrams.drawio) – four sequence diagrams (start battle, battle round, load characters, save battle).
-
-![UML class diagram](docs/diagrams/class-diagram.png)
