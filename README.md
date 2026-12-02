@@ -4,11 +4,11 @@ A C# console application for turn-based battles. The player manages a collection
 
 ## Purpose
 
-This project is the CET2007 *Functional Application Design and Development* assessment, Scenario 1. It demonstrates object-oriented design (classes, inheritance, interfaces, polymorphism, encapsulation), collections and generics, file handling (JSON and TXT), search and sort algorithms, exception handling, three design patterns and unit testing with MSTest.
+This project is the CET2007 Functional Application Design and Development assessment, Scenario 1. It demonstrates object-oriented design (classes, inheritance, interfaces, polymorphism, encapsulation), collections and generics, file handling (JSON and TXT), search and sort algorithms, exception handling, three design patterns and unit testing with MSTest.
 
 ## How to run (Visual Studio 2026)
 
-1. Install **Visual Studio 2026** with the *.NET desktop development* workload (.NET 10 SDK).
+1. Install **Visual Studio 2026** with the .NET desktop development workload (.NET 10 SDK).
 2. Clone the repository (or unzip the source) and double-click **`GameBattleSystem.slnx`**.
 3. In *Solution Explorer*, right-click the **GameBattleSystem** project and choose *Set as Startup Project*.
 4. Press **Ctrl+F5** (run without debugging) or **F5** (run with debugging). The console window opens with the main menu.
