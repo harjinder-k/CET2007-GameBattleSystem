@@ -64,7 +64,7 @@ After every player action (attack, defend or special ability) the enemy makes a 
 * **Minimal `Program.cs`:** it only creates `GameApp` and calls `Run()`.
 
 ## Project structure
-
+```
 GameBattleSystem.slnx
 GameBattleSystem/              console application
   Program.cs
@@ -77,7 +77,7 @@ GameBattleSystem/              console application
   UI/            GameApp, BattleRunner, InputHelper, ConsoleDisplay
   Data/          characters.json, battles.json, battle_log.txt
 GameBattleSystem.Tests/        MSTest unit and integration tests (48 tests)
-
+```
 ## Tests
 
 48 MSTest tests in seven fixtures, named `TestFixture_ClassNameTests` with methods named `Method_Scenario_Expected` (Arrange-Act-Assert):
