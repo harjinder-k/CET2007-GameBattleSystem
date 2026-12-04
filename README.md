@@ -1,6 +1,6 @@
 # Game Character and Battle System
 
-This is my CET2007 project (Scenario 1). It is a console game written in C# where you pick a character and fight a turn-based battle against a computer enemy.
+This is my CET2007 project (Scenario 1). It is a console game written in C# where you pick a character and fight a turn-based battle against a computer enemy. 
 
 ## What it does
 
