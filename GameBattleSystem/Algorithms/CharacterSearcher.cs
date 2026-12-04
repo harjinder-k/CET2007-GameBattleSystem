@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 using GameBattleSystem.Models;
-
+ 
 namespace GameBattleSystem.Algorithms
 {
     /// <summary>Manual searching algorithms (Week 8).</summary>
